@@ -22,3 +22,6 @@ Features:
 - Gender selection
 - Age and fare inputs
 - Survival probability prediction
+Screenshot:
+ predicted output
+https://drive.google.com/file/d/1sjB_O8Sf4Lj5N7TfaMz8MvNZpflUOVpa/view?usp=drivesdk
